@@ -1,0 +1,8 @@
+Flask
+flask-login
+flask-sqlalchemy
+playwright
+google-genai
+pydantic
+python-dotenv
+gunicorn
